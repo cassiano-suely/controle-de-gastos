@@ -1,1 +1,29 @@
-<h1>Controle de gastos </h1>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial scale=1.0">
+ <title>Controle de Gastos</title>
+ <style>
+   * { box-sizing: border-box; font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    body { background-color: #121212; color: #f1f1f1; padding: 16px; max-width: 500px; margin: auto; }
+    h1 { text-align: center; margin-bottom: 16px; font-size: 22px; }
+    h2 { font-size: 16px; margin-bottom: 10px; color: #ccc; }
+
+    .linha-data { display: flex; gap: 8px; }
+    .linha-data select { margin-bottom: 0; }
+
+    .resumo { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 16px; }
+    .card { background: #1e1e1e; padding: 12px; border-radius: 8px; flex: 1; text-align: center; }
+    .card span { display: block; font-size: 12px; color: #aaa; margin-bottom: 4px; }
+    .card strong { font-size: 16px; }
+    .verde { color: #4caf50; }
+    .vermelho { color: #f44336; }
+
+    .box { background: #1e1e1e; padding: 14px; border-radius: 8px; margin-bottom: 16px; }
+    label { display: block; font-size: 13px; margin-bottom: 6px; color: #ccc; }
+    input, select, button { width: 100%; padding: 12px; margin-bottom: 12px; border-radius: 6px; border: none; font-size: 16px; }
+    input, select { background: #2c2c2c; color: #fff; }
+    button { background: #2196f3; color: #fff; font-weight: bold; cursor: pointer; margin-bottom: 0; }
+    button:active { opacity: 0.8; }
+    
