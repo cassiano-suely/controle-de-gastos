@@ -27,3 +27,51 @@
     button { background: #2196f3; color: #fff; font-weight: bold; cursor: pointer; margin-bottom: 0; }
     button:active { opacity: 0.8; }
     
+    .vazio { text-align: center; color: #777; padding: 20px; font-size: 14px; }
+    .item { background: #1e1e1e; padding: 12px; border-radius: 8px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+    .item-info small { color: #aaa; display: block; font-size: 12px; margin-top: 2px; }
+    .btn-excluir { background: #f44336; width: auto; padding: 6px 10px; font-size: 12px; margin-left: 10px; }
+    </style>
+    </head>
+    <body>
+
+<h1>Meu Controle de Gastos</h1>
+<div class="box">
+<label>Selecione o Mês para ver ou registrar:</label>
+<div class="linha-data">
+<select id="selectMes">
+   <option value="Janeiro">Janeiro</option>
+   <option value="Fevereiro">Fevereiro</option>
+   <option value="Março">Março</option>
+   <option value="Abril">Abril</option>
+   <option value="Maio">Maio</option>
+   <option value="Junho">Junho</option>
+   <option value="Julho">Julho</option>
+   <option value="Agosto">Agosto</option>
+   <option value="Setembro">Setembro</option>
+   <option value="Outubro">Outubro</option>
+   <option value="Novembro">Novembro</option>
+   <option value="Dezembro">Dezembro</option>
+</select>
+
+<select id="selectAno">
+  <option value="2026">2026</option>
+  <option value="2027">2027</option>
+  <option value="2028">2028</option>
+</select>
+</div>
+</div>
+
+<div class="resumo">
+  <div class="card">
+    <span>Ganhos</span>
+    <strong id="totalGanhos" class="verde">R$ 0,00</strong>
+  </div>
+
+  <div class="resumo">
+    <div class="card">
+      
+
+
+
+
